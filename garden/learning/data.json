@@ -1,0 +1,543 @@
+{
+  "schema": 1,
+  "updated": "2026-12-12",
+  "focus": "missing-2",
+  "courses": [
+    {
+      "id": "missing",
+      "title": "The Missing Semester of Your CS Education (2026)",
+      "source": "MIT",
+      "field": "开发工具",
+      "priority": "P1",
+      "status": "学习中",
+      "added": null,
+      "started": null,
+      "completed": null,
+      "url": "https://missing.csail.mit.edu/2026/",
+      "summary": "第一课核心学习、终端实验与主动复述已完成；第二课正在学习。未完成全部官方习题。",
+      "units": [
+        {
+          "id": "missing-1",
+          "title": "01 · Shell 入门",
+          "status": "核心已完成",
+          "completed": "2026-12-12",
+          "note": "命令、路径、管道、脚本、权限；完成复述，熟练度待积累。"
+        },
+        {
+          "id": "missing-2",
+          "title": "02 · 命令行环境",
+          "status": "学习中",
+          "note": "环境变量与时区已讨论；下一步：export 与子进程。"
+        }
+      ]
+    },
+    {
+      "id": "ai-everyone",
+      "title": "AI for Everyone",
+      "source": "DeepLearning.AI",
+      "field": "人工智能",
+      "priority": "P1",
+      "status": "观看完成",
+      "added": null,
+      "started": null,
+      "completed": "2026-12-11",
+      "url": "https://www.deeplearning.ai/courses/ai-for-everyone/",
+      "summary": "已看完整门课程，讨论了机器学习分类、数据划分、AI 项目与组织应用。个人输出尚未发布。"
+    },
+    {
+      "id": "cs50x",
+      "title": "CS50x",
+      "source": "Harvard",
+      "field": "计算机基础",
+      "priority": "P2",
+      "status": "候选课程",
+      "url": "https://cs50.harvard.edu/x/"
+    },
+    {
+      "id": "cs50p",
+      "title": "CS50P",
+      "source": "Harvard",
+      "field": "编程",
+      "priority": "P2",
+      "status": "候选课程",
+      "url": "https://cs50.harvard.edu/python/"
+    },
+    {
+      "id": "cs50w",
+      "title": "CS50 Web",
+      "source": "Harvard",
+      "field": "Web 开发",
+      "priority": "P2",
+      "status": "候选课程",
+      "url": "https://cs50.harvard.edu/web/"
+    },
+    {
+      "id": "function",
+      "title": "Function Calling",
+      "source": "OpenAI",
+      "field": "人工智能",
+      "priority": "P2",
+      "status": "候选课程",
+      "url": "https://platform.openai.com/docs/guides/function-calling"
+    },
+    {
+      "id": "fabrication",
+      "title": "How to Make (Almost) Anything",
+      "source": "MIT",
+      "field": "数字制造",
+      "priority": "P3",
+      "status": "候选课程",
+      "url": "https://fab.cba.mit.edu/classes/MAS.863/"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "terminal",
+      "title": "Terminal 终端",
+      "field": "开发工具",
+      "status": "初步理解",
+      "definition": "接收文字输入并显示程序输出的界面。",
+      "links": [
+        "shell"
+      ]
+    },
+    {
+      "id": "shell",
+      "title": "Shell 命令解释器",
+      "field": "开发工具",
+      "status": "已实践",
+      "definition": "解析命令、启动程序、组合工具。",
+      "links": [
+        "terminal",
+        "process",
+        "path",
+        "pipe",
+        "script",
+        "env"
+      ]
+    },
+    {
+      "id": "process",
+      "title": "进程 Process",
+      "field": "计算机基础",
+      "status": "初步理解",
+      "definition": "正在运行的程序实例，由操作系统管理资源。",
+      "links": [
+        "shell",
+        "os",
+        "env"
+      ]
+    },
+    {
+      "id": "os",
+      "title": "操作系统 OS",
+      "field": "计算机基础",
+      "status": "已接触",
+      "definition": "管理硬件资源、文件、进程及权限的软件。OS 是 Operating System 的缩写。",
+      "links": [
+        "process",
+        "permission"
+      ]
+    },
+    {
+      "id": "path",
+      "title": "PATH 搜索路径",
+      "field": "开发工具",
+      "status": "已实践",
+      "definition": "Shell 查找外部命令时使用的目录列表。",
+      "links": [
+        "shell",
+        "env"
+      ]
+    },
+    {
+      "id": "args",
+      "title": "参数与引号",
+      "field": "开发工具",
+      "status": "已实践",
+      "definition": "参数向命令提供输入；引号控制 Shell 对空格和变量等内容的处理。",
+      "links": [
+        "shell",
+        "script"
+      ]
+    },
+    {
+      "id": "pipe",
+      "title": "管道 Pipe",
+      "field": "开发工具",
+      "status": "初步理解",
+      "definition": "将一个程序的标准输出连接到另一个程序的标准输入。",
+      "links": [
+        "shell",
+        "redirect"
+      ]
+    },
+    {
+      "id": "redirect",
+      "title": "重定向 Redirection",
+      "field": "开发工具",
+      "status": "已实践",
+      "definition": "改变程序输入或输出的去向，例如 > 写入文件，>> 追加。",
+      "links": [
+        "pipe",
+        "script"
+      ]
+    },
+    {
+      "id": "script",
+      "title": "脚本 Script",
+      "field": "编程",
+      "status": "已实践",
+      "definition": "把可执行的命令或代码保存到文件中，以便重复运行。",
+      "links": [
+        "shell",
+        "loop",
+        "permission",
+        "interpreter"
+      ]
+    },
+    {
+      "id": "interpreter",
+      "title": "解释器 Interpreter",
+      "field": "编程",
+      "status": "初步理解",
+      "definition": "读取并执行某种语言的代码的程序。",
+      "links": [
+        "script",
+        "shell"
+      ]
+    },
+    {
+      "id": "permission",
+      "title": "文件权限 Permission",
+      "field": "计算机基础",
+      "status": "已实践",
+      "definition": "规定不同用户对文件的读取、写入与执行权限。",
+      "links": [
+        "os",
+        "script"
+      ]
+    },
+    {
+      "id": "loop",
+      "title": "变量、条件与循环",
+      "field": "编程",
+      "status": "初步理解",
+      "definition": "保存值、按条件选择行为、重复执行操作。",
+      "links": [
+        "script"
+      ]
+    },
+    {
+      "id": "env",
+      "title": "环境变量 Environment Variable",
+      "field": "开发工具",
+      "status": "学习中",
+      "definition": "提供给程序的命名配置数据，例如 PATH 和 TZ；程序决定如何使用。",
+      "links": [
+        "path",
+        "process",
+        "shell",
+        "export"
+      ]
+    },
+    {
+      "id": "export",
+      "title": "export 与子进程",
+      "field": "开发工具",
+      "status": "待实验",
+      "definition": "将 Shell 变量标记为可传递给之后启动的子进程。",
+      "links": [
+        "env",
+        "process"
+      ]
+    },
+    {
+      "id": "python",
+      "title": "Python",
+      "field": "编程",
+      "status": "已接触",
+      "definition": "通用编程语言；已有变量、列表、字典和函数等基础接触。",
+      "links": [
+        "interpreter",
+        "loop"
+      ]
+    },
+    {
+      "id": "git",
+      "title": "Git 与版本控制",
+      "field": "开发工具",
+      "status": "已接触",
+      "definition": "记录代码文件的变化历史。",
+      "links": [
+        "hash"
+      ]
+    },
+    {
+      "id": "hash",
+      "title": "哈希与 SHA",
+      "field": "密码学",
+      "status": "初步理解",
+      "definition": "由数据计算固定长度的值。SHA 是 Secure Hash Algorithm（安全散列算法）。",
+      "links": [
+        "git",
+        "blockchain"
+      ]
+    },
+    {
+      "id": "key",
+      "title": "密钥与数字签名",
+      "field": "密码学",
+      "status": "已接触",
+      "definition": "密钥参与密码学运算；数字签名可验证数据是否得到对应私钥持有者的授权。",
+      "links": [
+        "blockchain"
+      ]
+    },
+    {
+      "id": "blockchain",
+      "title": "区块链 Blockchain",
+      "field": "分布式系统",
+      "status": "初步理解",
+      "definition": "将记录分成相互关联的区块，并通过验证与共识规则维护记录。",
+      "links": [
+        "hash",
+        "key",
+        "pow",
+        "web3"
+      ]
+    },
+    {
+      "id": "pow",
+      "title": "工作量证明 PoW",
+      "field": "分布式系统",
+      "status": "初步理解",
+      "definition": "Proof of Work；通过计算成本参与区块竞争，让验证结果相对容易。",
+      "links": [
+        "blockchain"
+      ]
+    },
+    {
+      "id": "web3",
+      "title": "Web3 与加密货币",
+      "field": "分布式系统",
+      "status": "已接触",
+      "definition": "围绕去中心化应用和数字资产控制权的理念及应用；技术机制不保证经济价值。",
+      "links": [
+        "blockchain",
+        "pow"
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI / ML / DL",
+      "field": "人工智能",
+      "status": "初步理解",
+      "definition": "AI（人工智能）是广义领域；ML（机器学习）从数据中学习规律；DL（深度学习）使用多层神经网络。",
+      "links": [
+        "training",
+        "ner",
+        "agent"
+      ]
+    },
+    {
+      "id": "training",
+      "title": "训练、验证与测试集",
+      "field": "人工智能",
+      "status": "初步理解",
+      "definition": "训练用于学习参数，验证用于选择设置，测试用于评估泛化表现。",
+      "links": [
+        "ai",
+        "eval"
+      ]
+    },
+    {
+      "id": "ner",
+      "title": "NER 命名实体识别",
+      "field": "人工智能",
+      "status": "初步理解",
+      "definition": "Named Entity Recognition：识别文本中的人名、地点、机构等实体。",
+      "links": [
+        "ai"
+      ]
+    },
+    {
+      "id": "agent",
+      "title": "Agent 与 Workflow",
+      "field": "AI 应用工程",
+      "status": "已接触",
+      "definition": "工作流组织任务步骤；智能体可依据目标与反馈选择行动。",
+      "links": [
+        "ai",
+        "rag",
+        "eval"
+      ]
+    },
+    {
+      "id": "rag",
+      "title": "RAG 检索增强生成",
+      "field": "AI 应用工程",
+      "status": "已接触",
+      "definition": "Retrieval-Augmented Generation：检索相关资料，作为模型回答时的额外上下文。",
+      "links": [
+        "agent",
+        "ai"
+      ]
+    },
+    {
+      "id": "eval",
+      "title": "Eval 评估",
+      "field": "AI 应用工程",
+      "status": "已接触",
+      "definition": "通过案例、指标和人工检查评估系统表现。",
+      "links": [
+        "agent",
+        "training"
+      ]
+    },
+    {
+      "id": "api",
+      "title": "API 接口",
+      "field": "网络与软件",
+      "status": "已接触",
+      "definition": "Application Programming Interface：软件之间约定的交互方式。",
+      "links": [
+        "agent",
+        "shell"
+      ]
+    }
+  ],
+  "journal": [
+    {
+      "date": "2026-12-11",
+      "title": "AI for Everyone · 观看完成",
+      "course": "ai-everyone",
+      "summary": "完成课程观看；课程讨论涵盖人工智能、机器学习、训练与测试、AI 项目及组织应用。观看完成与独立掌握区分记录。",
+      "topics": [
+        "ai",
+        "training",
+        "ner"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Missing Semester · 第一课核心主线",
+      "course": "missing",
+      "summary": "复盘终端、Shell、路径搜索、管道、重定向、脚本和文件权限；完成终端操作与三道开放式复述。尚未完成全部官方习题。",
+      "topics": [
+        "terminal",
+        "shell",
+        "path",
+        "pipe",
+        "script",
+        "permission"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "密码学与区块链 · 探索支线",
+      "course": null,
+      "summary": "从 SHA 与数字指纹延伸到密钥、区块链、共识、挖矿奖励与货币价值，讨论何时需要区块链。",
+      "topics": [
+        "hash",
+        "key",
+        "blockchain",
+        "pow",
+        "web3"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Missing Semester · 第二课进行中",
+      "course": "missing",
+      "summary": "理解环境变量是程序可读取的配置数据；讨论时区名称与规则的对应。下一步实际比较 export 前后 Python 读取变量的结果。",
+      "topics": [
+        "env",
+        "export",
+        "process"
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "q": "终端中的命令是怎样运行的？",
+      "a": "终端接收输入，Shell 解析命令，必要时通过 PATH 寻找程序，操作系统启动进程，终端显示输出。Shell 内建命令不必经过外部程序搜索。"
+    },
+    {
+      "q": "有图形界面与 Python，为什么还需要 Shell？",
+      "a": "Shell 擅长调用和组合现有工具；Python 擅长编写复杂逻辑。两者能力重叠，可以协作。"
+    },
+    {
+      "q": "脚本怎样实现自动化？",
+      "a": "保存执行规则，通过变量、条件与循环处理不同输入，不只是固定地重复指令。"
+    },
+    {
+      "q": "数字指纹等于密钥吗？",
+      "a": "不等于。哈希值帮助识别数据；密钥用于密码学运算，普通 SHA 不需要密钥。"
+    },
+    {
+      "q": "校内成绩系统需要区块链吗？",
+      "a": "如果已有可信管理机构，普通数据库通常足够。跨机构验证可考虑区块链或数字签名，取决于约束。"
+    },
+    {
+      "q": "挖矿奖励从哪里来？",
+      "a": "以比特币为例，收入由协议规定的新币发行及交易手续费构成；奖励激励资源投入，但不保证货币具有市场价值。"
+    },
+    {
+      "q": "环境变量就是程序运行环境吗？",
+      "a": "不是。它是命名的配置数据；例如 TZ 可以提供时区名称，程序再根据规则计算当地时间。"
+    }
+  ],
+  "methods": [
+    {
+      "id": "abstract",
+      "title": "抽象",
+      "en": "Abstraction",
+      "type": "通用思维方法",
+      "category": "系统与结构",
+      "summary": "隐藏暂时不需要的细节，通过明确的接口理解和使用系统。",
+      "example": "从命令理解工具的输入与输出，而不必先理解其全部内部代码。",
+      "boundary": "抽象可能隐藏重要约束；出现异常时需要返回细节。"
+    },
+    {
+      "id": "compose",
+      "title": "组合",
+      "en": "Composition",
+      "type": "通用思维方法",
+      "category": "系统与结构",
+      "summary": "连接独立功能，完成更复杂的任务。",
+      "example": "Shell 管道连接多个程序。",
+      "boundary": "各部分接口需兼容，错误会沿流程传播。"
+    },
+    {
+      "id": "automation",
+      "title": "自动化",
+      "en": "Automation",
+      "type": "学科方法与原则",
+      "category": "执行与流程",
+      "summary": "将可重复操作和明确判断规则转化为可执行流程。",
+      "example": "利用脚本、条件和循环处理文件。",
+      "boundary": "需求不稳定时，自动化的维护成本可能超过收益。"
+    },
+    {
+      "id": "tradeoff",
+      "title": "技术取舍",
+      "en": "Trade-offs",
+      "type": "通用思维方法",
+      "category": "判断与决策",
+      "summary": "从真实问题与约束出发比较方案。",
+      "example": "在已有可信管理机构的情况下评估区块链是否必要。",
+      "boundary": "不能只比较短期复杂度，还需考虑可靠性和扩展性。"
+    },
+    {
+      "id": "config",
+      "title": "配置与代码分离",
+      "en": "Separation of configuration and code",
+      "type": "学科方法与原则",
+      "category": "系统与结构",
+      "summary": "将相对稳定的执行逻辑与可变化的运行条件分开。",
+      "example": "通过环境变量指定程序的运行配置。",
+      "boundary": "当前作为软件工程设计原则，不直接视为跨学科通用方法。"
+    }
+  ]
+}
